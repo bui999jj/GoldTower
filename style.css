@@ -29,7 +29,6 @@ nav a:hover,nav a[aria-current]{color:var(--gold)}nav a[aria-current]{text-decor
 .hero img{display:block;width:100%;height:min(760px,64vw);object-fit:cover;object-position:50% 85%}
 .photo{align-items:center}.photo img{display:block;width:100%;height:auto;border-radius:12px}.photo h2{margin-bottom:22px}
 .rooms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 18px;margin-top:44px}figure{margin:0}.rooms img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:12px}figcaption{padding-top:12px;font-size:16px;line-height:1.6}figcaption b{display:block;color:var(--gold);font-size:19px}.cap{margin-top:24px;font-size:15px}
-.rooms img[src="room-black.jpg"]{object-position:100% 50%}
 .split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px)}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:34px}
